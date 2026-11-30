@@ -14,4 +14,4 @@ jobs:
       - uses: ./
         with:
           urls: "https://webtoolsrealm.com https://onestopwebtools.com"
-          fail-on-problem: "false"
+          fail-on-problem: "true"
