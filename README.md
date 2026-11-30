@@ -7,6 +7,7 @@
 [![Online Tools](https://img.shields.io/badge/Try_it_online-webtoolsrealm.com-2ea44f?style=for-the-badge)](https://webtoolsrealm.com)
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Website_Health_Check-blue?style=for-the-badge&logo=github)](https://github.com/marketplace/actions/website-health-check-by-web-tools-realm)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Website Health Check](https://github.com/webtoolsrealm/website-checker-cli/actions/workflows/website-health.yml/badge.svg)](https://github.com/webtoolsrealm/website-checker-cli/actions/workflows/website-health.yml)
 
 **Don't want to install anything?** Every check below has a free online version at **[webtoolsrealm.com](https://webtoolsrealm.com)**. No signup needed.
 
