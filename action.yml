@@ -1,0 +1,35 @@
+name: "Website Health Check by Web Tools Realm"
+description: "Check website uptime, SSL expiry, redirect chains and Gzip compression on every push or on a schedule."
+author: "Web Tools Realm"
+branding:
+  icon: "activity"
+  color: "green"
+
+inputs:
+  urls:
+    description: "Space-separated list of URLs to check"
+    required: true
+  ssl-warn-days:
+    description: "Warn when an SSL certificate expires within this many days"
+    required: false
+    default: "14"
+  fail-on-problem:
+    description: "Fail the workflow if any problem is found (true/false)"
+    required: false
+    default: "true"
+
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Install Web Tools Realm CLI
+      shell: bash
+      run: pip install --quiet "${{ github.action_path }}"
+    - name: Run health check
+      shell: bash
+      run: |
+        FAIL_FLAG=""
+        if [ "${{ inputs.fail-on-problem }}" = "true" ]; then FAIL_FLAG="--fail"; fi
+        wtr check ${{ inputs.urls }} --ssl-warn-days "${{ inputs.ssl-warn-days }}" --markdown "$GITHUB_STEP_SUMMARY" $FAIL_FLAG

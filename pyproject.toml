@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webtoolsrealm"
+version = "1.0.0"
+description = "Website checker CLI: status, redirects, SSL, HTTP headers, DNS, Gzip and open ports. Free online versions at webtoolsrealm.com"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Web Tools Realm"}]
+requires-python = ">=3.8"
+dependencies = ["requests>=2.28", "dnspython>=2.3"]
+keywords = ["website checker", "ssl checker", "redirect checker", "dns lookup", "uptime", "seo", "devops", "github action"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Internet :: WWW/HTTP :: Site Management",
+]
+
+[project.urls]
+Homepage = "https://webtoolsrealm.com"
+"Online Tools" = "https://webtoolsrealm.com"
+Source = "https://github.com/webtoolsrealm/website-checker-cli"
+
+[project.scripts]
+wtr = "webtoolsrealm.cli:main"
+
+[tool.setuptools]
+packages = ["webtoolsrealm"]
