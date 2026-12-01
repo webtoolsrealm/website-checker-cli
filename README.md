@@ -9,6 +9,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Website Health Check](https://github.com/webtoolsrealm/website-checker-cli/actions/workflows/website-health.yml/badge.svg)](https://github.com/webtoolsrealm/website-checker-cli/actions/workflows/website-health.yml)
 
+📖 **Also from us:** [Free SEO Plugin for Claude Code](https://webtoolsrealm.com/blog/free-seo-plugin-for-claude-code)
+
 **Don't want to install anything?** Every check below has a free online version at **[webtoolsrealm.com](https://webtoolsrealm.com)**. No signup needed.
 
 </div>
@@ -99,6 +101,11 @@ This CLI is the command-line companion to **[Web Tools Realm](https://webtoolsre
 - [URL Encoder](https://webtoolsrealm.com/tool/url-encoder) / [Decoder](https://webtoolsrealm.com/tool/url-decoder)
 
 📚 Guides on redirects, DNS errors and more on the [Web Tools Realm blog](https://webtoolsrealm.com/blog).
+
+## 🔗 Related
+
+- [seo-toolkit](https://github.com/webtoolsrealm/seo-toolkit): SEO audits, redirect maps, schema and content briefs as Claude Code slash commands
+- [claude-code-seo](https://github.com/webtoolsrealm/claude-code-seo): the extended Claude Code SEO plugin with bundled Python checkers and an automatic on-page SEO hook
 
 ## 🤝 Contributing
 
